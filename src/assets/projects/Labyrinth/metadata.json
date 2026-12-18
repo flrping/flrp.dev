@@ -1,0 +1,20 @@
+{
+    "name": "Labyrinth",
+    "tags": ["Game"],
+    "stack": ["Kotlin", "Rune", "LWJGL"],
+    "links": [
+        {
+            "name": "Itch.io",
+            "url": "https://flrp.itch.io/labyrinth"
+        },
+        {
+            "name": "GitHub",
+            "url": "https://github.com/flrping/labyrinth"
+        }
+    ],
+    "month": 10,
+    "year": 2026,
+    "endMonth": 11,
+    "endYear": 2026,
+    "state": "released"
+}

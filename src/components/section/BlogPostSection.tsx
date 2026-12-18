@@ -36,6 +36,10 @@ const BlogPostSection = () => {
             <FadeContainer isLoading={isLoading}>
                 {error || !post || !linkDate ? (
                     <article className='blog-post mt-30'>
+                        <Link href='/blog' className='blog-post-back'>
+                            <i className='fa-solid fa-arrow-left mr-2'></i>
+                            Back to blog
+                        </Link>
                         <h1 className='blog-post-title'>Post Not Found</h1>
                         <p>
                             We could not find the blog post you were looking for. It may have been removed or the URL is
@@ -60,31 +64,31 @@ const BlogPostSection = () => {
                             </div>
                         )}
                         <header className='blog-post-header'>
-                            <div className='flex flex-row items-center'>
+                            <Link href='/blog' className='blog-post-back'>
+                                <i className='fa-solid fa-arrow-left mr-2'></i>
+                                Back to blog
+                            </Link>
+                            <div className='flex flex-row items-center gap-4'>
                                 <h1 className='blog-post-title'>{post.title}</h1>
                                 <Link
                                     href={`https://github.com/flrping/flrp.dev/blob/main/src/assets/blog/${linkDate(post.date)}/content.md`}
                                     target='_blank'
                                     rel='noopener noreferrer'
-                                    className='mx-2 ml-auto'
+                                    className='ml-auto text-lg text-(--foreground-muted) hover:text-(--accent)'
                                     title='View post on GitHub'
+                                    aria-label='View post on GitHub'
                                 >
-                                    <i
-                                        className='fa-brands fa-github text-2xl'
-                                        style={{ color: 'var(--foreground-muted)' }}
-                                    ></i>
+                                    <i className='fa-brands fa-github'></i>
                                 </Link>
                                 <Link
                                     href={`https://twitter.com/intent/tweet?url=https://flrp.dev/blog/${post.slug}`}
                                     target='_blank'
                                     rel='noopener noreferrer'
-                                    className='mx-2'
+                                    className='text-lg text-(--foreground-muted) hover:text-(--accent)'
                                     title='Share'
+                                    aria-label='Share'
                                 >
-                                    <i
-                                        className='fa-solid fa-share-nodes text-2xl'
-                                        style={{ color: 'var(--foreground-muted)' }}
-                                    ></i>
+                                    <i className='fa-solid fa-share-nodes'></i>
                                 </Link>
                             </div>
                             <div className='blog-post-meta'>
@@ -104,7 +108,6 @@ const BlogPostSection = () => {
                                 )}
                             </div>
                         </header>
-                        <hr className='blog-post-divider my-4' />
                         <div className='blog-post-body'>
                             {fullRemark(post.content, `/api/posts/images`, { post: linkDate(post.date) })}
                         </div>

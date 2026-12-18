@@ -1,6 +1,6 @@
 {
     "name": "Royal",
-    "tags": ["AI", "MCP", "Tool"],
+    "tags": ["AI"],
     "stack": ["Python", "MCP"],
     "links": [
         {
@@ -9,5 +9,6 @@
         }
     ],
     "month": 2,
-    "year": 2026
+    "year": 2026,
+    "state": "in-development"
 }

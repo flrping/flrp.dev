@@ -6,13 +6,17 @@ interface LinkCardProps {
 
 const LinkCard = ({ link }: LinkCardProps) => {
     return (
-        <div className='p-5 border border-(--border) bg-(--surface) hover:bg-(--surface-elevated) transition-colors'>
-            <h5 className='text-sm uppercase text-(--accent)'>{link.name}</h5>
-            <p className='text-xs text-(--foreground-muted) mt-1'>{link.type}</p>
-            <a className='text-sm text-(--foreground) mt-2 block hover:opacity-80' href={link.link} target='_blank'>
-                {link.text}
-            </a>
-        </div>
+        <a
+            className='group px-6 py-4 border border-(--border) bg-(--surface) hover:bg-(--surface-elevated) transition-colors flex flex-row items-center gap-3'
+            href={link.link}
+            target='_blank'
+            rel='noopener noreferrer'
+        >
+            <p className='text-(--accent) uppercase truncate shrink-0'>{link.name}</p>
+            <p className='text-xs text-(--foreground) truncate min-w-0'>{link.type}</p>
+            <span className='text-xs text-(--foreground-muted) shrink-0 ml-auto'>{link.text}</span>
+            <i className='fa-solid fa-arrow-up-right-from-square text-xs text-(--foreground-muted) group-hover:text-(--accent)'></i>
+        </a>
     );
 };
 

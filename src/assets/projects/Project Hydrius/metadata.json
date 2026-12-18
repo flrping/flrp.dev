@@ -1,6 +1,6 @@
 {
     "name": "Project Hydrius",
-    "tags": ["Game Server", "Microservice", "Membership"],
+    "tags": ["Game Server"],
     "stack": ["Java", "MySQL", "RabbitMQ", "Spring"],
     "links": [
         {
@@ -13,5 +13,6 @@
         }
     ],
     "month": 10,
-    "year": 2024
+    "year": 2024,
+    "state": "in-development"
 }

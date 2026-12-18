@@ -1,6 +1,6 @@
 {
     "name": "Tavern",
-    "tags": ["Website", "Project Management", "Self-Host"],
+    "tags": ["Project Management"],
     "stack": ["Next.js", "React", "Prisma", "Tailwind CSS", "TypeScript"],
     "links": [
         {
@@ -9,5 +9,6 @@
         }
     ],
     "month": 1,
-    "year": 2026
+    "year": 2026,
+    "state": "one-shot"
 }

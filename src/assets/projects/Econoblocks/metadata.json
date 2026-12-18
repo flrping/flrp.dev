@@ -1,6 +1,6 @@
 {
     "name": "Econoblocks",
-    "tags": ["Plugin", "Free"],
+    "tags": ["Plugin"],
     "stack": ["Java", "SQLite", "Guice"],
     "links": [
         {
@@ -25,5 +25,6 @@
         }
     ],
     "month": 4,
-    "year": 2021
+    "year": 2021,
+    "state": "maintained"
 }

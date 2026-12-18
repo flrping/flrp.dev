@@ -1,6 +1,6 @@
 {
     "name": "Tracker",
-    "tags": ["Plugin", "Free", "Paid"],
+    "tags": ["Plugin"],
     "stack": ["Java", "Guice"],
     "links": [
         {
@@ -17,5 +17,6 @@
         }
     ],
     "month": 3,
-    "year": 2021
+    "year": 2021,
+    "state": "maintained"
 }

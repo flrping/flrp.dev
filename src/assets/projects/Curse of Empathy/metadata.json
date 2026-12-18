@@ -1,6 +1,6 @@
 {
     "name": "Curse of Empathy",
-    "tags": ["Game", "Action"],
+    "tags": ["Game"],
     "stack": ["Godot"],
     "links": [
         {
@@ -13,5 +13,8 @@
         }
     ],
     "month": 2,
-    "year": 2026
+    "year": 2026,
+    "endMonth": 2,
+    "endYear": 2026,
+    "state": "released"
 }

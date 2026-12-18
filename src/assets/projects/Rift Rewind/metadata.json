@@ -1,6 +1,6 @@
 {
     "name": "Rift Rewind",
-    "tags": ["AI", "League of Legends", "Insights"],
+    "tags": ["AI"],
     "stack": ["Next.js", "tRPC", "AWS", "Amazon Bedrock", "Prisma", "Tailwind CSS", "TypeScript"],
     "links": [
         {
@@ -9,5 +9,8 @@
         }
     ],
     "month": 9,
-    "year": 2025
+    "year": 2025,
+    "endMonth": 11,
+    "endYear": 2025,
+    "state": "one-shot"
 }

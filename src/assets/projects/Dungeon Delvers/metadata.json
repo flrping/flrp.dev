@@ -1,6 +1,6 @@
 {
     "name": "Dungeon Delvers",
-    "tags": ["Game", "Hack-and-Slash"],
+    "tags": ["Game"],
     "stack": ["Godot"],
     "links": [
         {
@@ -13,5 +13,8 @@
         }
     ],
     "month": 12,
-    "year": 2025
+    "year": 2025,
+    "endMonth": 2,
+    "endYear": 2026,
+    "state": "released"
 }

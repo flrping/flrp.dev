@@ -14,7 +14,7 @@ const BlogSection = () => {
 
     useEffect(() => {
         if (data && more) {
-            setPosts((prev) => [...prev, ...data.posts]);
+            setPosts((prev) => [...prev, ...data.posts.filter((post) => !prev.some((p) => p.slug === post.slug))]);
             setMore(false);
         }
     }, [data, more]);
@@ -32,8 +32,8 @@ const BlogSection = () => {
 
     return (
         <div className='min-h-screen'>
-            <div className='max-w-7xl mx-auto px-4 pt-[10rem] pb-[5rem]'>
-                <h3 className='text-center mb-[3rem] uppercase'>BLOG</h3>
+            <div className='max-w-7xl mx-auto px-4 pt-30 pb-20'>
+                <h1 className='text-center mb-5 text-(--accent) text-xl uppercase'>BLOG</h1>
                 <div className='grid grid-cols-1 md:grid-cols-2 gap-4'>
                     {posts.length === 0 && isLoading
                         ? Array.from({ length: 4 }).map((_, index) => (
@@ -47,17 +47,19 @@ const BlogSection = () => {
                               </div>
                           ))}
                 </div>
-                <div className='flex justify-center mt-[3rem]'>
-                    <button
-                        className='btn btn-primary'
-                        onClick={() => {
-                            setPage(page + 1);
-                            setMore(true);
-                        }}
-                    >
-                        Load More
-                    </button>
-                </div>
+                {data && page < data.totalPages && (
+                    <div className='flex justify-center mt-8'>
+                        <button
+                            className='border border-(--border) bg-(--surface) px-4 py-2 text-sm text-(--foreground) hover:border-(--accent) hover:text-(--accent) hover:bg-(--surface-elevated) transition-colors cursor-pointer'
+                            onClick={() => {
+                                setPage(page + 1);
+                                setMore(true);
+                            }}
+                        >
+                            Load More
+                        </button>
+                    </div>
+                )}
             </div>
         </div>
     );

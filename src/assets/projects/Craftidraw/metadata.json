@@ -1,6 +1,6 @@
 {
     "name": "Craftidraw",
-    "tags": ["Website", "Whiteboard", "Planner"],
+    "tags": ["Tool"],
     "stack": ["TypeScript", "Prisma", "Next.js", "tRPC", "T3"],
     "links": [
         {
@@ -13,5 +13,6 @@
         }
     ],
     "month": 11,
-    "year": 2024
+    "year": 2024,
+    "state": "maintained"
 }

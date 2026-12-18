@@ -1,6 +1,6 @@
 {
     "name": "Two Body Problem",
-    "tags": ["Game", "Platformer"],
+    "tags": ["Game"],
     "stack": ["Godot"],
     "links": [
         {
@@ -13,5 +13,8 @@
         }
     ],
     "month": 10,
-    "year": 2025
+    "year": 2025,
+    "endMonth": 1,
+    "endYear": 2026,
+    "state": "released"
 }

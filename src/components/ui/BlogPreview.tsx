@@ -25,7 +25,7 @@ const BlogPreview = ({ post }: BlogPreviewProps) => {
                             {post.tags.map((tag, index) => (
                                 <span
                                     key={tag + index}
-                                    className='bg-(--accent) px-2 py-1 text-[10px] text-(--on-accent)'
+                                    className='border border-(--border) px-2 py-0.5 text-[10px] text-(--foreground-muted)'
                                 >
                                     {tag}
                                 </span>
@@ -33,10 +33,8 @@ const BlogPreview = ({ post }: BlogPreviewProps) => {
                         </div>
                     )}
                     {post.date && (
-                        <div className='ml-auto text-xs text-(--foreground-muted)'>
+                        <div className='ml-auto shrink-0 whitespace-nowrap text-xs text-(--foreground-muted)'>
                             <time dateTime={formattedDate.isoString}>{formattedDate.date}</time>
-                            {' at '}
-                            <time dateTime={formattedDate.isoString}>{formattedDate.time}</time>
                         </div>
                     )}
                 </div>

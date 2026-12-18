@@ -1,6 +1,6 @@
 {
     "name": "Rune",
-    "tags": ["Game Engine", "Java", "Kotlin", "LWJGL", "OpenGL"],
+    "tags": ["Game Engine"],
     "stack": ["Java", "Kotlin", "LWJGL", "OpenGL"],
     "links": [
         {
@@ -9,5 +9,6 @@
         }
     ],
     "month": 4,
-    "year": 2026
+    "year": 2026,
+    "state": "in-development"
 }

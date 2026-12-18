@@ -1,7 +1,7 @@
 {
     "name": "Wyrmlings",
-    "tags": ["Website", "Services"],
-    "stack": ["JavaScript", "MySQL", "Express", "React"],
+    "tags": ["Website"],
+    "stack": ["TypeScript", "Next.js", "Tailwind CSS"],
     "links": [
         {
             "name": "Website",
@@ -9,5 +9,6 @@
         }
     ],
     "month": 1,
-    "year": 2025
+    "year": 2025,
+    "state": "maintained"
 }

@@ -1,7 +1,7 @@
 {
     "name": "Relic",
-    "tags": ["Game Engine", "Java", "Kotlin", "LWJGL", "OpenGL"],
-    "stack": ["Java", "Kotlin", "LWJGL", "OpenGL"],
+    "tags": ["Game"],
+    "stack": ["Java", "Kotlin", "Rune", "LWJGL", "OpenGL"],
     "links": [
         {
             "name": "GitHub",
@@ -9,5 +9,6 @@
         }
     ],
     "month": 12,
-    "year": 2025
+    "year": 2025,
+    "state": "in-development"
 }

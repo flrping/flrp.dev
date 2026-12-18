@@ -1,6 +1,6 @@
 {
     "name": "Espresso",
-    "tags": ["Library", "Hooks", "Utility"],
+    "tags": ["Library"],
     "stack": ["Java"],
     "links": [
         {
@@ -9,5 +9,6 @@
         }
     ],
     "month": 9,
-    "year": 2023
+    "year": 2023,
+    "state": "maintained"
 }
